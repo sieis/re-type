@@ -1,5 +1,7 @@
 # Typing for Literary Speedrunners
 
+> **Moved.** re-Type now lives in [Re-Verse](https://github.com/sieis/Re-Verse-Web) at https://verses.progressandperfection.com/type/. The old site, https://re-type.netlify.app, redirects there through the `_redirects` file, so keep its Netlify project running. This repo is no longer updated.
+
 A simple interface for practicing typing. Comes with Bible verses and literary passages so my kids have good things to meditate on while learning to type.
 
 Added bonus: an auto start/stop timer for a little competition.
